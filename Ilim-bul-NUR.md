@@ -1,0 +1,1 @@
+Niyetıń shın bolsa maqsetińe jeteseń
